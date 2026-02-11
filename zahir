@@ -1,0 +1,66 @@
+using System;
+
+namespace OláMundo
+{// inicío
+    class Program
+    {
+        static void Main(string[] args)// Metodo principal
+        {
+            Console.WriteLine("5!");// comando  escreva
+            Console.WriteLine(5 / 3);
+
+            //declaração de variaveis
+
+            //tipo do dado nome da variavel
+
+            //int (númerico inteiro ->0)
+            //double(númerorico real ->0.00)
+            //bool /valor logico v/f)
+            //char (uma única letra)
+            //string (cadeia de caracteres)
+
+            int n1 = 12;
+            int n2 = 12;
+
+            Console.WriteLine(n1 + n2);
+            Console.WriteLine(Math.PI);
+
+            //declarar a var nome e idade
+            // e apresentar: "Olá Rapha, você tem x anos!!"  
+
+            string Nome = "Augusta";
+            int idade = 24;
+
+            Console.WriteLine("Olá " + Nome + ", você tem " + idade + " anos");
+
+            // declarar UMA var númerica inteiro
+            //apresentar seu sucessor e seu antecessor
+
+            int numero = 5;
+
+            Console.WriteLine("seu numero é: " + (numero));
+            Console.WriteLine("seu antecessor  é:" + (numero - 1));
+            Console.WriteLine("seu sucessor é:" + (numero + 1));
+
+            //declarar duas Var inteiras e calcular
+            // a soma dos quadrados dos números a²+b²
+            // o quadrado da soma dos numeros (a+b)²
+
+            int numero1 = 10;
+            int numero2 = 5;
+
+            int qua1 = (numero1) * (numero1); // n1*n1
+            int qua2 = (numero2) * (numero2); // n2*n2
+
+            int soma1 = (numero1) + (numero2); //n1+n2 1
+            int soma2 = (qua1) + (qua2); // (n2*n2)+(n1*n1)
+
+            int qua3 = (soma1) * (soma1); // (n1+n2)*(n1+n2) 1
+
+            Console.WriteLine(numero1);
+            Console.WriteLine(numero2);
+            Console.WriteLine("a soma dos quadrados dos numeros: " + (soma2));
+            Console.WriteLine("o quadrado da soma dos numeros: " + (qua3));
+        }
+    }
+} // fim
